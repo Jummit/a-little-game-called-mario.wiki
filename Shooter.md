@@ -1,0 +1,7 @@
+# Shooter
+
+## Methods
+
+### shoot
+
+

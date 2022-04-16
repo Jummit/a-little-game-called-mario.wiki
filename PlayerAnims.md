@@ -1,0 +1,7 @@
+# PlayerAnims
+
+## Methods
+
+### playAnim
+
+

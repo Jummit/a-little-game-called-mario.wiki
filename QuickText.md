@@ -1,0 +1,7 @@
+# QuickText
+
+## Methods
+
+### reveal
+
+
