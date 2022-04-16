@@ -1,7 +1,0 @@
-# QueueFreeOnBigButtonPress
-
-## Methods
-
-### react
-
-

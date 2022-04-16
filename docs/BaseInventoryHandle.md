@@ -1,7 +1,0 @@
-# BaseInventoryHandle
-
-## Members
-
-### inventory
-
-

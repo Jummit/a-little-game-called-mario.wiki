@@ -1,7 +1,0 @@
-# SokobanGassyRandal
-
-## Members
-
-### rando
-
-

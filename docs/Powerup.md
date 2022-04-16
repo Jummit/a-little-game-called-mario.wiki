@@ -1,7 +1,0 @@
-# Powerup
-
-## Methods
-
-### collect
-
-

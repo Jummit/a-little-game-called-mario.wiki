@@ -1,7 +1,0 @@
-# DisappearingPlatform
-
-## Methods
-
-### bounce
-
-
