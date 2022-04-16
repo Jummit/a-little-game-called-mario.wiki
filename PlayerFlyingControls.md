@@ -1,11 +1,1 @@
 # PlayerFlyingControls
-
-## Methods
-
-### crash
-
-
-
-### gameOver
-
-

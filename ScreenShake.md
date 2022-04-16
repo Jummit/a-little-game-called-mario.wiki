@@ -1,15 +1,5 @@
 # ScreenShake
 
-## Members
-
-### amplitude
-
-
-
-### priority
-
-
-
 ## Methods
 
 ### start

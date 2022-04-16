@@ -13,7 +13,3 @@ Override this to make checks before emitting a signal
 ### disable_spoting
 
 Disable/Enable all shapes
-
-### enable_spoting
-
-

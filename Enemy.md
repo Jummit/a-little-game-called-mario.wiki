@@ -22,10 +22,6 @@ A midpoint between being alive and not. The enemy will die eventually,but will w
 
 Is the enemy in a death state?
 
-### kill
-
-
-
 ### disable_collision
 
 Helper function to disable collision. Useful if you want the enemy tofall through the world, for instance.

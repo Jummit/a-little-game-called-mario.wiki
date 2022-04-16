@@ -1,7 +1,1 @@
 # LevelCount
-
-## Members
-
-### currentLevel
-
-

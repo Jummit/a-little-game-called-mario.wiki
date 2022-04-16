@@ -1,11 +1,1 @@
 # Main
-
-## Members
-
-### completionSound
-
-
-
-### coinSound
-
-

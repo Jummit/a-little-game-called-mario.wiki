@@ -44,50 +44,8 @@ func land():
 	unsquash(0.18)
 
 
-## Members
-
-### motion
-
-
-
 ## Methods
-
-### try_slip
-
-
 
 ### land
 
 Use this for wallbanging
-
-### shoot
-
-
-
-### look_right
-
-
-
-### look_left
-
-
-
-### squash
-
-
-
-### stretch
-
-
-
-### unsquash
-
-
-
-### reset
-
-
-
-### bounce
-
-

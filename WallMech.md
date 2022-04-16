@@ -1,11 +1,5 @@
 # WallMech
 
-## Members
-
-### _motion
-
-
-
 ## Methods
 
 ### ai
@@ -15,10 +9,6 @@ This is function from Enemy.gd that we're overwriting
 ### move
 
 This is function from Enemy.gd that we're overwriting
-
-### shoot
-
-
 
 ### kill
 

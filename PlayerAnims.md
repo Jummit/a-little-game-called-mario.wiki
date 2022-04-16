@@ -1,7 +1,1 @@
 # PlayerAnims
-
-## Methods
-
-### playAnim
-
-

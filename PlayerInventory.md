@@ -1,7 +1,1 @@
 # PlayerInventory
-
-## Methods
-
-### reset
-
-

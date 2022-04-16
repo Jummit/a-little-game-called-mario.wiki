@@ -1,11 +1,1 @@
 # HitBubble
-
-## Members
-
-### speed
-
-
-
-### life
-
-
