@@ -1,25 +1,5 @@
 # BallPlayer
 
-	else:
-		#sprite.play("idle")
-		motion.x = lerp(motion.x, 0, 0.05)
-
-## Description
-
-	if Input.is_action_pressed("up"):
-		motion.y -= ACCEL * acceleration_modifier
-		"""
-		sprite.play("run")
-		# pointing the character in the direction he's running
-		
-		"""
-	elif Input.is_action_pressed("down"):
-		motion.y += ACCEL * acceleration_modifier
-		"""
-		sprite.play("run")
-		
-		
-
 ## Methods
 
 ### land()
