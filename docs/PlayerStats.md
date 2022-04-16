@@ -2,6 +2,6 @@
 
 ## Methods
 
-### reset() -> void:
+### reset() -> void
 
 Resets stats to default
