@@ -1,0 +1,7 @@
+# Coin
+
+## Methods
+
+### collect
+
+

@@ -1,0 +1,25 @@
+# WallMech
+
+## Members
+
+### _motion
+
+
+
+## Methods
+
+### ai
+
+This is function from Enemy.gd that we're overwriting
+
+### move
+
+This is function from Enemy.gd that we're overwriting
+
+### shoot
+
+
+
+### kill
+
+The PlayerProjectile.gd expects the enemy to be in the "enemy" groupand have a "kill(killer)" function. I think this would be better as agenearl signal, but this is how it is currently done.Here I am overwriting the Enemy.gd's kill function since this unithas health and therefore acts differently.PlayerProjectile.gd does NOT supply a damage value, howeverI added a damage var here in case other powerups will eventuallyIt is set to 1 here so the game doesn't complain if the projectile has nodamage var.
