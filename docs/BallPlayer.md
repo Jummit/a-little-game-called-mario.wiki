@@ -46,6 +46,6 @@ func land():
 
 ## Methods
 
-### land
+### land():
 
 Use this for wallbanging

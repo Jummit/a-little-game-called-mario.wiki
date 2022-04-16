@@ -2,6 +2,6 @@
 
 ## Methods
 
-### on_bounce
+### on_bounce(_body: KinematicBody2D):
 
 override in children to extend the box behavior

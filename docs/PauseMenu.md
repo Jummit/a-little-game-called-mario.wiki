@@ -2,38 +2,46 @@
 
 ## Methods
 
-### pause_toggle
+### _ready():
+
+#Node ready override.
+
+### _process(_delta: float):
+
+#Node process override. @dt: the amount of time, in seconds, since last called. Superfluous here - unnecessary even! Vestigial, perhapsNOTE (jam):   This is a bit dirty still - in the event that someone changes the order of menu items, a lot of these              switch statements are going to need to be rewritten, since it's all hardcoded based on index value
+
+### pause_toggle(data: bool):
 
 #Callback for the signal "game_paused". @data: the desired pause state for the game @save: whether or not this should save settings on un-pause
 
-### set_item_style
+### set_item_style():
 
 #Updates and restyles each submenu item. Should be called whenever the currently selected item is changed.
 
-### wavify
+### wavify(item: RichTextLabel, amp: int = 25, freq: int = 1):
 
 #Sets a label's BBCode text to a yellow, wavy version of its normal text. Really only meant to be used in set_item_style. @item: the RichTextLabel we want to make C O O L @amp:  the amplitude of the wave effect, default=25 @freq: the frequency of the wave effect, default=1
 
-### go_to_menu
+### go_to_menu(menu: int):
 
 #Sets the currently active menu. Should be called whenever the desired menu is changed. @menu: the menu we want to switch to (should be assigned from the SUBMENU enum)
 
-### cam_lean_select
+### cam_lean_select(delta: int, label: RichTextLabel):
 
 #Updates the camera lean value in the global Settings. @delta: whether or not to move the faux-slider right (1) or left (-1) @label: the label that needs to be updated with the new value
 
-### screen_shake_toggle
+### screen_shake_toggle(label: RichTextLabel):
 
 #Updates the screen shake value in the global Settings. @label: the label that needs to be updated with the new value
 
-### crt_filter_toggle
+### crt_filter_toggle(label: RichTextLabel):
 
 #Updates the CRT filter value in the global Settings. @label: the label that needs to be updated with the new value
 
-### volume_select
+### volume_select(delta: int, label: RichTextLabel):
 
 #Updates the volume value for the currently selected bus in the global Settings. @delta: whether or not to move the faux-slider right (1) or left (-1) @label: the label that needs to be updated with the new valueNOTE (jam):   If we add more audio buses that need to be managed separately (i.e., a voice acting bus with its own volume),              the hacky ternary statement in this signal emission AS WELL AS the match statement in Main.gd's _on_volume_change              will both need to be updated
 
-### prepare_labels
+### prepare_labels():
 
 #Prepares all the labels with the loaded Settings. Should ONLY be called in _ready().

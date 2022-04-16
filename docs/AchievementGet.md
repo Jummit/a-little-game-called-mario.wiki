@@ -12,10 +12,10 @@ A dictionary containing the completed achievements as keys.
 
 ## Methods
 
-### get_achievements
+### get_achievements():
 
 Load the achievements from the Achievements folder.
 
-### check_achievements
+### check_achievements():
 
 Check if any achievement are completed.
