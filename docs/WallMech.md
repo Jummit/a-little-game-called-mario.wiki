@@ -1,5 +1,11 @@
 # WallMech[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd)
 
+## Members
+
+### max_speed[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd#L21)
+
+Exported vars for level designersFor reference, Vector2.LEFT = (-1, 0) Vector2.DOWN = (0 ,1)
+
 ## Methods
 
 ### ai(_delta: float) -> void[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd#L42)

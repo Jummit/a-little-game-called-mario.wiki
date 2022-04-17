@@ -1,5 +1,11 @@
 # Bub[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd)
 
+## Members
+
+### max_speed[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd#L27)
+
+Maximum movement speed
+
 ## Methods
 
 ### fire_bullet()[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd#L120)

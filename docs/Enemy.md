@@ -10,6 +10,12 @@ Emitted when the enemy is moving into a dead state.
 
 Emitted when the enemy has actually shuffled off this mortal coil.
 
+## Members
+
+### alive[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd#L12)
+
+Determines if the enemy is alive or not. AI and movement will onlybe processed if alive is true.
+
 ## Methods
 
 ### is_dying() -> bool[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd#L33)

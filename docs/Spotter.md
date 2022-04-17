@@ -1,5 +1,11 @@
 # Spotter[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Spotter.gd)
 
+## Members
+
+### report_to_node[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Spotter.gd#L6)
+
+Only alert a specific node, or everything inside a group
+
 ## Methods
 
 ### handle_setup()[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Spotter.gd#L35)

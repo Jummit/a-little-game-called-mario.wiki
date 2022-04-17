@@ -1,5 +1,15 @@
 # PauseMenu[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd)
 
+## Members
+
+### menus[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd#L20)
+
+##Godot nodesall of our submenus, ordered according to SUBMENU
+
+### labels[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd#L26)
+
+all of our submenu items, ordered according to SUBMENU
+
 ## Methods
 
 ### pause_toggle(data: bool)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd#L165)
