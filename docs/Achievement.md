@@ -1,4 +1,6 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Achievement.gd) An achievement the player can aquire by doing certain tasks.
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Achievement.gd)
+
+An achievement the player can aquire by doing certain tasks.
 
 ## Adding Achievements to the Game
 

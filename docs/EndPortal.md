@@ -1,4 +1,6 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/EndPortal.gd) ## Members
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/EndPortal.gd)
+
+## Members
 
 ### next_level_path[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/EndPortal.gd#L7)
 

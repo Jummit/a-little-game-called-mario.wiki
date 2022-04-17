@@ -1,4 +1,6 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Player.gd) ## Signals
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Player.gd)
+
+## Signals
 
 ### shooting[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Player.gd#L6)
 

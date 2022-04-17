@@ -1,4 +1,6 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd) ## Members
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd)
+
+## Members
 
 ### menus[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd#L20)
 

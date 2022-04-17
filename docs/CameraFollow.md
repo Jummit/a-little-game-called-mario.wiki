@@ -1,4 +1,6 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/levels/CameraFollow.gd) Camera Follow tutorial
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/levels/CameraFollow.gd)
+
+Camera Follow tutorial
 
 * Add this script on a level where you want the camera to follow something
 
