@@ -1,6 +1,4 @@
-# Toasty[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/Toasty.gd)
-
-An homage to Mortal Kombat.
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/Toasty.gd) An homage to Mortal Kombat.
 
 Upon collecting 10 coins in 2 seconds, Gassy Randal appears in the bottom right
 corner of the screen and an audio clip plays saying "toasty" in a high-

@@ -1,6 +1,4 @@
-# ConeSpotter[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ConeSpotter.gd)
-
-## Members
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ConeSpotter.gd) ## Members
 
 ### cone_width[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ConeSpotter.gd#L7)
 

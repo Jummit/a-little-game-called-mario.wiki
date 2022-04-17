@@ -1,6 +1,4 @@
-# Enemy[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd)
-
-## Signals
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd) ## Signals
 
 ### dying(killer)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd#L6)
 

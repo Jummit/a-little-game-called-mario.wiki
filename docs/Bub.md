@@ -1,6 +1,4 @@
-# Bub[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd)
-
-Implements the Bub enemy type.
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd) Implements the Bub enemy type.
 
 This enemy walks forward until it bumps into a wall at which point it
 reverses direction and continues. Affected by gravity and will fall

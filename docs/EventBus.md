@@ -1,6 +1,4 @@
-# EventBus[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/EventBus.gd)
-
-## Signals
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/EventBus.gd) ## Signals
 
 ### bgm_changed(data)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/EventBus.gd#L18)
 

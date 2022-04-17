@@ -1,6 +1,4 @@
-# PlayerProjectile[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/PlayerProjectile.gd)
-
-## Signals
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/PlayerProjectile.gd) ## Signals
 
 ### destroyed[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/PlayerProjectile.gd#L5)
 

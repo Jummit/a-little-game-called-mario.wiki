@@ -1,6 +1,4 @@
-# WallMech[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd)
-
-Using the Enemy class that someone else made.
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd) Using the Enemy class that someone else made.
 
 The Bub enemy is using collision layer 4 and mask 2 so this enemy is as well.
 Unfortunately, most of the worlds are made as layer 1 so we need to mask 1

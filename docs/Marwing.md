@@ -1,6 +1,4 @@
-# Marwing[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Marwing.gd)
-
-## Methods
+[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Marwing.gd) ## Methods
 
 ### delta_strafe (input_name: String,dt: float) -> float[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Marwing.gd#L40)
 
