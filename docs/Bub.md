@@ -1,10 +1,11 @@
-# Bub
+# Bub[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd
 
 ## Methods
 
-### fire_bullet()
+### fire_bullet()[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd#L120)
 
 called from the animation controller
-### squash(time = 0.1, _returnDelay = 0)
+
+### squash(time = 0.1, _returnDelay = 0)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd#L159)
 
 This isn't the best place to put these tweening functions and also copied from PlayerCouldn't this be an animation?

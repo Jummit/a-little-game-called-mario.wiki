@@ -1,7 +1,7 @@
-# Settings
+# Settings[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/Settings.gd
 
 ## Members
 
-### settings_name
+### settings_name[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/Settings.gd#L6)
 
 settings file name
