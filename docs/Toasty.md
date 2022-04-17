@@ -1,4 +1,4 @@
-# Toasty [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/Toasty.gd
+# Toasty[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/Toasty.gd)
 
 ## Members
 

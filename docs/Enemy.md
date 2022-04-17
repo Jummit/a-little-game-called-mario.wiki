@@ -1,4 +1,4 @@
-# Enemy [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd
+# Enemy[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd)
 
 ## Signals
 

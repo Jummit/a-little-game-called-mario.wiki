@@ -1,4 +1,4 @@
-# EventBus [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/EventBus.gd
+# EventBus[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/EventBus.gd)
 
 ## Signals
 
