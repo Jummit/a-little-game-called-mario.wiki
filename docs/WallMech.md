@@ -1,4 +1,4 @@
-# WallMech[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd
+# WallMech [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd
 
 ## Methods
 

@@ -1,4 +1,4 @@
-# AchievementGet[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/AchievementGet.gd
+# AchievementGet [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/AchievementGet.gd
 
 ## Members
 

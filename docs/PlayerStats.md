@@ -1,4 +1,4 @@
-# PlayerStats[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/resources/PlayerStats.gd
+# PlayerStats [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/resources/PlayerStats.gd
 
 ## Methods
 

@@ -1,4 +1,4 @@
-# Bub[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd
+# Bub [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd
 
 ## Methods
 

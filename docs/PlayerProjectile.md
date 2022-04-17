@@ -1,4 +1,4 @@
-# PlayerProjectile[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/PlayerProjectile.gd
+# PlayerProjectile [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/PlayerProjectile.gd
 
 ## Signals
 

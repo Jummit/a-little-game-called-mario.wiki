@@ -1,4 +1,4 @@
-# ScreenShake[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ScreenShake.gd
+# ScreenShake [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ScreenShake.gd
 
 ## Methods
 

@@ -1,4 +1,4 @@
-# BallPlayer[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/BallPlayer.gd
+# BallPlayer [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/BallPlayer.gd
 
 ## Methods
 

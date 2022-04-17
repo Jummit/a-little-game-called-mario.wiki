@@ -1,4 +1,4 @@
-# AxisMotion[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd
+# AxisMotion [↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd
 
 ## Members
 
