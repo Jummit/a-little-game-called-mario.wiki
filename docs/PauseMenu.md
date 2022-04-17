@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd)
-
 ## Members
 
 ### menus[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd#L20)
@@ -100,3 +98,6 @@
 
  Prepares all the labels with the loaded Settings. Should ONLY be called in _ready().
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/PauseMenu.gd)

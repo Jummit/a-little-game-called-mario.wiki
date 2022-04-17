@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/levels/CameraFollow.gd)
-
 Camera Follow tutorial
 
 * Add this script on a level where you want the camera to follow something
@@ -20,3 +18,6 @@ don't forget to make following false if you want the camera to stay there
 
 * Camera position resets when starting a new level, but if you want to reset it on the same level use "cameraF_reset_camera" 
 this will turn false 'following' variable and return the camera to where it started
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/levels/CameraFollow.gd)

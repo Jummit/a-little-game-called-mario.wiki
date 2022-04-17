@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd)
-
 ## Signals
 
 ### dying(killer)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd#L6)
@@ -66,3 +64,6 @@
 
  Called every _physics_process tick to move the enemy, if necessary.
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Enemy.gd)

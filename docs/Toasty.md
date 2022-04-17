@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/Toasty.gd)
-
 An homage to Mortal Kombat.
 
 Upon collecting 10 coins in 2 seconds, Gassy Randal appears in the bottom right
@@ -55,3 +53,6 @@ _input function or _process.
 
  Use this function when you add a secret trigger following a button combo.
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/Toasty.gd)

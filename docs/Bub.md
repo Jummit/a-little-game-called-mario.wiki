@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd)
-
 Implements the Bub enemy type.
 
 This enemy walks forward until it bumps into a wall at which point it
@@ -36,3 +34,6 @@ Bub asset by GrafxKid at https://grafxkid.itch.io/sprite-pack-1
 
  Couldn't this be an animation?
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd)

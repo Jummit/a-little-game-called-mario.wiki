@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Marwing.gd)
-
 ## Methods
 
 ### delta_strafe (input_name: String,dt: float) -> float[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Marwing.gd#L40)
@@ -10,3 +8,6 @@
 
   @dt				the amount of time, in seconds, since the last physics process
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Marwing.gd)

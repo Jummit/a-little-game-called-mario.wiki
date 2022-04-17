@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd)
-
 Using the Enemy class that someone else made.
 
 The Bub enemy is using collision layer 4 and mask 2 so this enemy is as well.
@@ -52,3 +50,6 @@ Also reusing the `res://scenes/enemies/Bullet.tscn` and `res://scenes/SimpleExpl
 
  damage var.
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd)

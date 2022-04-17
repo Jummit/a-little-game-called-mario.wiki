@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Ship.gd)
-
 ## Members
 
 ### max_hp[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Ship.gd#L5)
@@ -26,3 +24,6 @@
 
  note (jam): this is written as a function only so that it can be called in AnimationPlayer call method tracks
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Ship.gd)

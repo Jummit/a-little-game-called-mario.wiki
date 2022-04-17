@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Achievement.gd)
-
 An achievement the player can aquire by doing certain tasks.
 
 ## Adding Achievements to the Game
@@ -36,3 +34,6 @@ func check_achievements():
 
 Now you can create new resources with this type as described in
 "Using Existing Achievement Types"
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Achievement.gd)

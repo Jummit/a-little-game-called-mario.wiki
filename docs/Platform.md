@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Platform.gd)
-
 Implements a moving Platform enemy type.
 
 This moves in one direction until it collides with a wall, then turns around
@@ -17,3 +15,6 @@ Don't know how to fix that.
 
  Maximum movement speed
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Platform.gd)

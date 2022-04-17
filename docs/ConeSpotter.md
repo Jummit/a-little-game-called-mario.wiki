@@ -1,5 +1,3 @@
-[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ConeSpotter.gd)
-
 ## Members
 
 ### cone_width[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ConeSpotter.gd#L7)
@@ -34,3 +32,6 @@
 
  Automatically hides itself while spoting is disabled
 
+
+
+[Source Code ↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/ConeSpotter.gd)
