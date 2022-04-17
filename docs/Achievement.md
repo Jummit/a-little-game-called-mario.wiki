@@ -2,8 +2,6 @@
 
 An achievement the player can aquire by doing certain tasks.
 
-## Description
-
 # Adding Achievements to the Game
 
 ## Using Existing Achievement Types
