@@ -4,7 +4,8 @@
 
 ### bgm_changed(data)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/EventBus.gd#L18)
 
-The "stream" key will set the background music andthe "playing" will set whenever the music is playing
+The "stream" key will set the background music and
+the "playing" will set whenever the music is playing
 
 ### ui_visibility_changed(data)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/autoload/EventBus.gd#L21)
 

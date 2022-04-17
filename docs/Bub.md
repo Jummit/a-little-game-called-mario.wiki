@@ -14,4 +14,5 @@ called from the animation controller
 
 ### squash(time = 0.1, _returnDelay = 0)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd#L159)
 
-This isn't the best place to put these tweening functions and also copied from PlayerCouldn't this be an animation?
+This isn't the best place to put these tweening functions and also copied from Player
+Couldn't this be an animation?

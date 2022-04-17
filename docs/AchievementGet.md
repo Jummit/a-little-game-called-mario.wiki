@@ -4,7 +4,8 @@
 
 ### achievements[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/AchievementGet.gd#L9)
 
-A dictionary mapping the level number to the level achievements.The global array contains level agnostic achievements.
+A dictionary mapping the level number to the level achievements.
+The global array contains level agnostic achievements.
 
 ### completed[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scenes/ui/AchievementGet.gd#L13)
 

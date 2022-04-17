@@ -22,7 +22,10 @@ Sets the axis of this motion to the (normalized) axis.
 
 ### update_motion() -> Vector2[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd#L48)
 
-Updates the motion vector of this object, thenreturns the updated vector for convenience.Applies current jerk and acceleration, then setsthe new speed of the vector.
+Updates the motion vector of this object, then
+returns the updated vector for convenience.
+Applies current jerk and acceleration, then sets
+the new speed of the vector.
 
 ### get_motion() -> Vector2[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd#L55)
 
@@ -30,7 +33,10 @@ Gets the current motion vector of this object.
 
 ### set_motion(motion: Vector2)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd#L63)
 
-Projects the given motion vector onto the axisof this object, then sets the motion vector to the result.Ignores max_speed.Useful for setting motion with move_and_slide.
+Projects the given motion vector onto the axis
+of this object, then sets the motion vector to the result.
+Ignores max_speed.
+Useful for setting motion with move_and_slide.
 
 ### set_speed(new_speed: float)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd#L68)
 
@@ -46,7 +52,9 @@ Adds the given speed added_speed to this AxisMotion.
 
 ### interpolate_speed(target_speed: float, weight: float)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd#L85)
 
-Linearlly interpolates the speed towards the target speedas scaled by weight. Useful if you wish to add automaticdeceleration along an axis.
+Linearlly interpolates the speed towards the target speed
+as scaled by weight. Useful if you wish to add automatic
+deceleration along an axis.
 
 ### set_accel(new_accel: float)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/AxisMotion.gd#L90)
 
