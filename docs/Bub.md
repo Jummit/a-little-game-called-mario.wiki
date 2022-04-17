@@ -6,11 +6,13 @@
 
 Maximum movement speed
 
+
 ## Methods
 
 ### fire_bullet()[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd#L120)
 
 called from the animation controller
+
 
 ### squash(time = 0.1, _returnDelay = 0)[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/Bub.gd#L159)
 

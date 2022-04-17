@@ -6,6 +6,7 @@
 
 Emitted before deletion.
 
+
 ## Methods
 
 ### start_moving(dir: Vector2 = Vector2())[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/PlayerProjectile.gd#L19)

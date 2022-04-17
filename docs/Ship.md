@@ -6,13 +6,16 @@
 
 Max stats block
 
+
 ### hp[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Ship.gd#L12)
 
 Dynamic stats block
 
+
 ### move_forward[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/marwing/Ship.gd#L17)
 
 State information
+
 
 ## Methods
 

@@ -7,15 +7,18 @@
 Exported vars for level designers
 For reference, Vector2.LEFT = (-1, 0) Vector2.DOWN = (0 ,1)
 
+
 ## Methods
 
 ### ai(_delta: float) -> void[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd#L42)
 
 This is function from Enemy.gd that we're overwriting
 
+
 ### move(_delta: float) -> void[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd#L48)
 
 This is function from Enemy.gd that we're overwriting
+
 
 ### kill(killer: Object, damage: int = 1) -> void[↪](https://github.com/a-little-org-called-mario/a-little-game-called-mario/blob/main/scripts/WallMech.gd#L80)
 
