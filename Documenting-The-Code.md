@@ -7,7 +7,7 @@ Here is an example of a documented script:
 ````gdscript
 extends Sprite
 
-"""
+"""@wiki
 A basic enemy.
 
 A more detailed description
@@ -31,3 +31,5 @@ var health: int = 10
 func hit(amount):
    health -= 1
 ````
+
+To be added to the wiki the docstring has to start with `@wiki`.
